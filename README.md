@@ -8,4 +8,4 @@ A collection of small JavaScript projects to practice and demonstrate core front
 - 🔢 *Counter App* – Increment, decrement, and reset values.
 
 ## 🛠 Tech Stack
-HTML5 • CSS3 • JavaScript (ES6)
+HTML5 • CSS3 • JavaScript 
